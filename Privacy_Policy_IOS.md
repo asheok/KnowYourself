@@ -82,4 +82,4 @@ Updates to this Privacy Policy will be posted in this repository with a revised 
 
 Questions or security feedback:
 * **Repository:** [https://github.com/asheok/KnowYourself](https://github.com/asheok/KnowYourself)
-* **Support Email:** `support@knowyourself.app`
+* **Support Email:** `privacydevelopers@gmail.com`
