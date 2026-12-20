@@ -72,4 +72,4 @@ These Terms incorporate Apple's Standard Licensed Application End User License A
 ## 8. Contact
 
 * **Repository:** [https://github.com/asheok/KnowYourself](https://github.com/asheok/KnowYourself)
-* **Email:** `support@knowyourself.app`
+* **Email:** `privacydevelopers@gmail.com`
