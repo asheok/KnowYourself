@@ -33,5 +33,5 @@ Open **Settings → Restore Purchases** while signed into the Apple ID you used 
 
 ## Need Help or Want to Report a Bug?
 * **GitHub Issues:** [https://github.com/asheok/KnowYourself/issues](https://github.com/asheok/KnowYourself/issues)
-* **Support Email:** `support@knowyourself.app`
+* **Support Email:** `privacydevelopers@gmail.com`
 * **Legal:** [Privacy Policy](Privacy_Policy_IOS.md) • [Terms of Service](Terms_of_Service_IOS.md)
